@@ -8,8 +8,7 @@ Built in a few sessions to learn hand tracking as a first step toward 3D percept
 
 ## How it works
 - MediaPipe detects 21 hand landmarks per frame.
-- Pinch = distance thumb tip ↔ index tip, divided by hand size (wrist ↔ middle-finger base),
-  so it works at any distance from 
+- Pinch = distance thumb tip ↔ index tip, divided by hand size (wrist ↔ middle-finger base), so it works at any distance from the camera.
 - Pen is down when that ratio drops below `PINCH_THRESHOLD` (0.6). A dot on your index fingertip shows the state:
   **green** = drawing, **red** = pen up.
 - Each pinch starts a new stroke; strokes are drawn as connected line segments.
@@ -64,4 +63,3 @@ All settings are constants at the top of [air_draw.py](air_draw.py):
 - separate thresholds for pen down and pen up to stop strokes breaking when the ratio flickers near the threshold
 - smooth the fingertip position to get cleaner lines
 - next project: estimate the camera's path from a walking video
-amera's path from a walking video from a walking video
